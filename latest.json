@@ -1,12 +1,12 @@
 {
   "packageName": "im.nextmove.app",
-  "versionCode": 1796135280,
-  "versionName": "2.3.1.1796135280",
-  "apkUrl": "https://lkj1998.github.io/Nextmove-Android-Releases/releases/nextmove-1796135280-bbf7618e9e61.apk",
-  "size": 66364839,
-  "sha256": "bbf7618e9e614ecafa6335670e4f7247636c460d97c7251b394831db61745dac",
-  "publishedAt": "2026-12-01T14:37:58.085Z",
-  "commit": "e2df305ac60a8460f070bbe68b89f267d156128c",
+  "versionCode": 1796144539,
+  "versionName": "2.3.1.1796144539",
+  "apkUrl": "https://lkj1998.github.io/Nextmove-Android-Releases/releases/nextmove-1796144539-8b19918ffce5.apk",
+  "size": 66367683,
+  "sha256": "8b19918ffce55d313f0da25be91e16dd64b61fe06cacf293d250144106113be1",
+  "publishedAt": "2026-12-01T17:12:20.823Z",
+  "commit": "5045b93698e5f3dc3843985d65da2b37e7b99b12",
   "channel": "stable",
   "uiMode": "bundled"
 }
